@@ -1,6 +1,8 @@
 
 ### November 2026
 
+- [October 21, 2026](https://www.forex.com/en-us/news-and-analysis/usd-mxn-analysis-mexican-peso-weakens-ahead-of-key-inflation-data/)
+
 The USD/MXN exchange rate climbed roughly **5.8% over the past month**, rising from around **18.63** in late October (and an intraday low near **18.41** on November 17) to **19.72** by November 26, 2026.
 
 Rather than a broad U.S. dollar surge, the move was primarily driven by a sharp **unwinding of the Mexican peso "carry trade"** as the interest rate gap between the two countries shrank to its narrowest level since 2008:
