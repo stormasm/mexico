@@ -1,5 +1,18 @@
 
-### References
+### November 2026
+
+The USD/MXN exchange rate climbed roughly **5.8% over the past month**, rising from around **18.63** in late October (and an intraday low near **18.41** on November 17) to **19.72** by November 26, 2026.
+
+Rather than a broad U.S. dollar surge, the move was primarily driven by a sharp **unwinding of the Mexican peso "carry trade"** as the interest rate gap between the two countries shrank to its narrowest level since 2008:
+
+1. **Banxico Cut Interest Rates (November 5):** Banco de México (Banxico) lowered its benchmark overnight rate by 25 basis points to **6.25%**—its lowest level since March 2022. Even though Mexico's mid-November headline inflation ticked up to nearly 4.0%, softer core inflation (3.68%) led markets to price in a prolonged hold rather than a rate rebound.
+2. **Expectations for a Federal Reserve Hike:** While Banxico has been cutting, the U.S. Federal Reserve raised rates to a **3.75%–4.00%** range in September and held steady in October with two policymakers dissenting in favor of another hike. Strong U.S. consumer confidence and labor market data reinforced expectations (~85% probability) that the Fed will hike rates again at its December 9 meeting.
+3. **Carry Trade Unwind:** For years, investors borrowed in lower-yielding currencies to buy higher-yielding Mexican pesos. With the U.S.–Mexico rate differential compressed to **225–237.5 basis points** (and potentially shrinking to 200 basis points if the Fed hikes in December), the peso's yield cushion eroded, prompting traders to exit peso positions rapidly.
+4. **Slowing Mexican Quarterly Growth & Risk-Off Sentiment:** Mexico's quarter-over-quarter GDP growth cooled from 1.4% in Q2 to **0.9% in Q3**. Combined with late-November equity volatility and fresh U.S. tariff announcements on major global trading partners—even with Mexico's Section 301 investigation still pending—investors rotated out of emerging-market currencies.
+
+---
+
+### January 2026
 
 - [Jan 13, 2026](https://www.forex.com/en-us/news-and-analysis/usdmxn-outlook-the-super-peso-maintains-its-strength-following-us-inflation-data/)
 
