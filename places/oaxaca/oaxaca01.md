@@ -1,4 +1,4 @@
-Yes—while Oaxaca Click to open side panel for more information ’s historic center and main tourist corridors can feel lively and crowded, there are quieter residential *barrios* just on the edge of town as well as greener outlying areas and valley towns offering a slower pace, local character, and strong dining.
+Yes—while Oaxaca's historic center and main tourist corridors can feel lively and crowded, there are quieter residential *barrios* just on the edge of town as well as greener outlying areas and valley towns offering a slower pace, local character, and strong dining.
 
 ### **Mellow Barrios Just Outside the Bustle**
 
