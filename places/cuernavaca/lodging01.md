@@ -134,5 +134,40 @@ Whichever format you pick in **Centro**, walk the route to your nearest park (su
 
 ---
 
+For a hotel **outside Centro** that stays within roughly a **30-minute walk (about 1.2–1.5 miles / 2–2.4 km)** of the historic core, focus on **Acapantzingo**, **Las Quintas / Cantarranas**, and the **Carolina / northern edge** areas.
+
+A 30-minute walk in Cuernavaca is doable in cooler morning or late-afternoon hours, but **ravines (*barrancas*), uphill returns, and uneven sidewalks** can turn a map's "30-minute walk" into a steeper or longer trek—so checking the exact walking route on a map is essential before booking.
+
+### Recommended Hotels Outside Centro (~30 Minutes or Less on Foot)
+
+* **Orchidelirium Casa Hotel & Salud Estética** — *Neighborhood:* **Acapantzingo**
+* **Why it fits:** A small, high-rated boutique garden stay with a pool, lush greenery, and wellness services in a quieter residential pocket south of Centro.
+* **Walking note:** Good for local strolls and daytime walks toward the center, though you may want a taxi or rideshare on the way back uphill or in the evening.
+
+
+* **Hostería Las Quintas Hotel Restaurante Bar** — *Neighborhood:* **Las Quintas / Cantarranas**
+* **Why it fits:** Classic hacienda-style garden property with tropical grounds, pools, a restaurant, and strong guest ratings.
+* **Walking note:** Sits on the edge/east-southeast side of the central zone (often cited around 7 blocks or ~0.7 miles from central/Acapantzingo reference points), making it one of the more realistic garden/resort-style options for walking into town.
+
+
+* **Las Mañanitas Hotel Garden Restaurant and Spa** — *Neighborhood:* **Carolina** (just north of Centro)
+* **Why it fits:** Iconic colonial garden hotel famous for peacocks, tropical foliage, and upscale dining just north of the historic center.
+* **Walking note:** Roughly 7 blocks north of downtown—an appealing daytime walk toward central sights, though rates typically run much higher than mid-range boutique stays.
+
+
+
+### Neighborhoods That Fit This Radius vs. Ones That Usually Stretch It
+
+* **Acapantzingo (South of Centro):** Quiet, leafy, and garden-oriented; edge spots can sit within ~20–30 minutes on foot of central areas, while deeper pockets are better paired with occasional rideshares.
+* **Las Quintas / Cantarranas (East/Southeast of Centro):** Offers lush garden grounds and classic hotels within a manageable walk for active walkers, depending on the exact street and ravine crossings.
+* **Carolina (North of Centro):** Gives a greener, more tucked-away approach just north of the historic core.
+* **Vista Hermosa (East/Northeast):** Often feels farther than 30 minutes on foot from the historic plazas, with more spread-out residential blocks—making it better if you plan to use rideshares rather than walk everywhere.
+
+### Quick Tip Before You Book
+
+Plug the exact hotel pin and **Jardín Borda** or **Plaza de Armas** into Google Maps using **Walking** mode—and switch to **Terrain** view to spot steep slopes or *barranca* detours that do not show up as obstacles in a straight line.
+
+---
+
 
 
