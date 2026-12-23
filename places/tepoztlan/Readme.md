@@ -3,3 +3,4 @@
 
 Tuesday Dec 22, 2026
 
+- [Tatala Hotel and Garden](https://tatalahotel.com/)
