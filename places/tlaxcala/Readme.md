@@ -1,4 +1,24 @@
 
+---
+
+**Desiderio Hernández Xochitiotzin** (1922–2007) was a major 20th-century Mexican muralist and painter best known for chronicling the history, indigenous heritage, and traditions of **Tlaxcala**. His signature monument is the sweeping mural cycle inside the **State Government Palace (Palacio de Gobierno)** in Tlaxcala.
+
+---
+
+### Life and Career
+
+* **Origins:** Born on February 11, 1922, in San Bernardino Contla, Tlaxcala, he died on September 14, 2007, in Tlaxcala at age 85.
+* **Artistic Movement:** He was a founding member of the **Salón de la Plástica Mexicana** and worked in muralism, oil, and mixed media on paper and board.
+* **Legacy:** A cultural foundation established to preserve his work continues to support research, exhibitions, and cultural programs.
+
+### Major Themes and Works
+
+* **Tlaxcala Government Palace Murals:** Painted over decades in the second half of the 20th century, these murals trace Tlaxcalan history—including pre-Hispanic rituals and deities such as Camaxtli, Tlahuicole, the Flower Wars, encounters and negotiations with Hernán Cortés, colonial status, and post-Independence history.
+* **Recurring Motifs:** Beyond historical narratives, he painted markets, festivals, rural life, landscapes, religious customs, and symbolic figures such as *Miquiztli* (Death), represented in collections including the Museum of Modern Art (MoMA).
+* **Visual Style:** His work pairs bold color, dense compositions, and figurative realism to connect contemporary viewers with ancestral and regional identity.
+
+
+---
 
 Based on Mexico's 2020 census figures, the largest cities/localities in Tlaxcala are **Villa Vicente Guerrero (San Pablo del Monte)**, **Huamantla**, **Chiautempan**, **Apizaco**, **Zacatelco**, and **Calpulalpan**.
 
